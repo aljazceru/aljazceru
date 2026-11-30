@@ -14,7 +14,7 @@ Cypherpunk in perpetual training. Occasionally writing on [disobey.dev](https://
 - [spark.observer](https://spark.observer) - Spark Bitcoin L2 explorer with network analytics
 - [ark.observer](https://ark.observer) - Explorer for both mainnet implementations of Ark on Bitcoin 
 - [Mango](https://github.com/aljazceru/mango) - confidential AI app with no vendor lock-in
-- [Hench](https://github.com/autonomica-xyz/hench) - turn your Android phone into a Nostr worker that earns sats
+- [Hench](https://github.com/autonomica-xyz/hench) - turn your Android phone into a AI agent worker that earns money for jobs
 - [Sparehour](https://github.com/autonomica-xyz/sparehour) - self-hosted control plane for running inference and batch jobs on your own or rented GPUs
 - [Confidential Inference SDK](https://github.com/aljazceru/confidential-inference-sdk) - fail-closed Rust SDK that only talks to inference providers after attestation checks out
 - [TailBait](https://github.com/aljazceru/tailbait) - detect devices that are following you
