@@ -24,7 +24,6 @@ Cypherpunk in perpetual training. Occasionally writing on [disobey.dev](https://
 - [pubky.tech](https://pubky.tech/)
 - [liquidnetwork.wiki](https://liquidnetwork.wiki/)
 - [cryptoanarchy.info](https://cryptoanarchy.info/)
-- [eursat.eu](https://eursat.eu/)
 - [ungovernable.tech](https://ungovernable.tech)
 - [theprofoundprogrammer.org](https://theprofoundprogrammer.org/)
 
